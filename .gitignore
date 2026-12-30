@@ -1,0 +1,60 @@
+node_modules/
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Konfigurasi dan file AI / LLM
+# Claude
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+.mcp.json
+
+# Instruksi agent umum
+AGENTS.md
+AGENT.md
+.agents/
+llms.txt
+llms-full.txt
+
+# Cursor
+.cursor/
+.cursorrules
+.cursorignore
+.cursorindexingignore
+
+# GitHub Copilot
+.github/copilot-instructions.md
+.github/instructions/
+.github/prompts/
+.github/chatmodes/
+.github/agents/
+
+# Gemini, Codex
+.gemini/
+GEMINI.md
+.codex/
+
+# Windsurf, Cline, Roo, Continue, Aider
+.windsurf/
+.windsurfrules
+.cline/
+.clinerules
+.roo/
+.roorules
+.continue/
+.aider*
+
+# Lainnya (Kiro, Junie, Amazon Q, OpenCode, Qwen)
+.kiro/
+.junie/
+.amazonq/
+.opencode/
+.qwen/
+QWEN.md
+
+# Catatan AI pribadi
+ai-notes/
+prompt.txt
+chat.md
